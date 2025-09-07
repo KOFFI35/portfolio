@@ -1,0 +1,159 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; 
+
+}
+body{
+    font-family: arial, sans-serif;
+    line-height: 1.6;
+    text-align: center;
+}
+header, #container, footer {
+   max-width: 1200px;
+   margin: 0 auto;
+   width: 100%;
+   padding-left: 20px;
+   padding-right: 20px; 
+}
+header{
+    background-color: black;
+    color: white;
+    padding: 20px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    padding: 20px 0;
+}
+footer {
+    padding: 20px;
+}
+ .header-left h2 {
+    margin-left: 20px;
+}
+.header-left h2 strong {
+    color: #c83f3f;
+}
+.menu{
+    display: flex;
+    list-style: none;
+    margin-right: 20px;
+}
+.menu li a {
+ color: white;
+ text-decoration: none;
+ padding: 10px 15px;
+ transition: background-color 0,3s;
+
+}
+.accueil {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px;
+    text-align: left;
+}
+#presentation-text{
+    flex: 1;
+    padding-right: 20px;
+}
+#presentation-image{
+    max-width: 100%;
+    height: auto;
+    padding-right: 20px;
+}
+#A-propos {
+    background-color: #838383;
+    padding: 50px 0;
+    width: 100%;
+    color: white;
+}
+.special{
+    color: #091ed8;
+}
+p{
+    font-size: 22px;
+}
+.about-content{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 50px;
+}
+.about-text {
+    flex: 1;
+    text-align: left;
+    padding-right: 20px;
+}
+.about-image img{
+    border-radius: 50px;
+    padding-right: 20px;
+}
+#projets{ 
+   padding: 50px 0;
+}
+.projet-list{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+ }
+ .projet-item{
+    background-color: #f4f4f4;
+    padding: 50px 0;
+    border: 3px solid #ddd;
+    border-radius: 5px;
+    padding: 20px;
+    width: 30%;
+ }
+#skills{
+  background-color: #838383;
+  padding: 50px 0;
+  .gauche{
+     display: flex;
+    flex-direction: column;
+  } 
+  .droite{
+    display: flex;
+    flex-direction: column;
+  }
+}
+
+.container{
+    display: flex;
+    justify-content:center;
+    gap: 50px;
+    padding: 2px;
+    text-align: center;
+}
+.progressbar{
+    background-color: white;
+    border-radius: 5px;
+    padding: 20px;
+    width:100%;
+    display: bloc;
+    margin-bottom: 10px;
+}
+#contact{
+    background-color: rgb(3, 3, 3);
+    display: block;
+    width: 100%;
+    padding: 20px;
+    color: white;
+}
+textarea{
+    min-height: 200px;
+    display: flex;
+     margin-left: auto;
+    margin-right: auto;
+}
+input{
+    display: block;
+    margin-bottom: 10px;
+    padding: 10px;
+    width: 100px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
